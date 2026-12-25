@@ -1,4 +1,4 @@
-[![npm version](https://badge.fury.io/js/star-correct.svg)](https://badge.fury.io/js/star-correct)  [![travis cli](https://travis-ci.org/Decagon/star.js.svg)](https://travis-ci.org/Decagon/star.js/branches)  [![downloads](https://img.shields.io/npm/dm/star-correct.svg)](https://www.npmjs.com/package/star-correct) [![Join the chat at https://gitter.im/Decagon/star.js](https://badges.gitter.im/Decagon/star.js.svg)](https://gitter.im/Decagon/star.js?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![npm version](https://badge.fury.io/js/star-correct.svg)](https://badge.fury.io/js/star-correct)  [![downloads](https://img.shields.io/npm/dm/star-correct.svg)](https://www.npmjs.com/package/star-correct)
 
 # star.js
 
@@ -101,7 +101,7 @@ Star.js doesn't use prouncination, and it doesn't focus tonnes on the first lett
 
 ### Demo
 
-A demo is available at https://decagon.github.io/star.js/ (thanks to @njt1982 for getting the demo working nicely)
+A demo is available at https://alexyorke.github.io/star.js/ (thanks to @njt1982 for getting the demo working nicely)
 
 ### Issues
 
